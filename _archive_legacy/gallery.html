@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery — School Innovation Council</title>
+    <meta name="description" content="Highlights from the SIC innovation journey across Choithram Educational Society campuses." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css" />
+    <style>
+      /* Gallery page specific */
+      .gallery-page-hero {
+        padding: 140px var(--gutter) var(--s-3xl);
+        max-width: var(--max-w);
+        margin: 0 auto;
+        background: var(--bg-deep);
+        position: relative;
+        z-index: 2;
+      }
+
+      .gallery-page-hero h1 {
+        font-size: clamp(2.4rem, 5vw, 4rem);
+        margin-bottom: var(--s-md);
+      }
+
+      .gallery-page-hero p {
+        max-width: 500px;
+      }
+
+      .gallery-main {
+        padding: var(--s-2xl) var(--gutter) var(--s-5xl);
+        max-width: var(--max-w);
+        margin: 0 auto;
+        background: var(--bg-deep);
+        position: relative;
+        z-index: 2;
+      }
+
+      .gallery-main-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-auto-rows: 240px;
+        gap: var(--s-md);
+      }
+
+      .gallery-main-item {
+        background: var(--bg-raised);
+        border: 1px solid var(--border-subtle);
+        border-radius: var(--r-md);
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all var(--dur-norm) var(--ease);
+        position: relative;
+      }
+
+      .gallery-main-item:hover {
+        border-color: var(--border-hover);
+        transform: scale(1.01);
+      }
+
+      .gallery-main-item--wide {
+        grid-column: span 2;
+      }
+
+      .gallery-main-item--tall {
+        grid-row: span 2;
+      }
+
+      .gallery-main-item img {
+        width: 100%; height: 100%;
+        object-fit: cover;
+        transition: transform var(--dur-slow) var(--ease);
+      }
+
+      .gallery-main-item:hover img {
+        transform: scale(1.04);
+      }
+
+      .gallery-placeholder-inner {
+        text-align: center;
+      }
+
+      .gallery-placeholder-inner .ph-icon {
+        width: 40px; height: 40px;
+        border: 1.5px solid var(--text-faint);
+        border-radius: var(--r-sm);
+        margin: 0 auto var(--s-sm);
+      }
+
+      .gallery-placeholder-inner span {
+        font-size: 0.78rem;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        color: var(--text-faint);
+      }
+
+      .gallery-back {
+        display: inline-flex;
+        align-items: center;
+        gap: var(--s-sm);
+        font-size: 0.82rem;
+        color: var(--text-muted);
+        margin-bottom: var(--s-2xl);
+        transition: color var(--dur-fast) ease;
+      }
+      .gallery-back:hover { color: var(--text-primary); }
+
+      .gallery-footer {
+        border-top: 1px solid var(--border-subtle);
+        padding: var(--s-2xl) var(--gutter);
+        text-align: center;
+        background: var(--bg-deep);
+        position: relative;
+        z-index: 2;
+      }
+      .gallery-footer p {
+        font-size: 0.82rem;
+        color: var(--text-faint);
+        margin: 0 auto;
+      }
+      .gallery-footer a {
+        color: var(--text-muted);
+        transition: color var(--dur-fast) ease;
+      }
+      .gallery-footer a:hover { color: var(--text-primary); }
+
+      @media (max-width: 768px) {
+        .gallery-main-grid {
+          grid-template-columns: 1fr;
+          grid-auto-rows: 200px;
+        }
+        .gallery-main-item--wide,
+        .gallery-main-item--tall {
+          grid-column: span 1;
+          grid-row: span 1;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="site-nav scrolled" id="siteNav">
+      <a href="./" class="nav-brand">SIC</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="./">Home</a></li>
+        <li><a href="./#about">About</a></li>
+        <li><a href="./#ecosystem">Ecosystem</a></li>
+        <li><a href="./#campuses">Campuses</a></li>
+        <li><a href="./gallery.html" class="active">Gallery</a></li>
+      </ul>
+      <a href="mailto:sic@choithramschool.com" class="nav-cta">Get in Touch</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span>
+      </button>
+    </nav>
+
+    <main>
+      <section class="gallery-page-hero">
+        <a href="./" class="gallery-back">← Back to Home</a>
+        <h1>Innovation in Action</h1>
+        <p>Highlights from our innovation journey across Choithram Educational Society campuses.</p>
+      </section>
+
+      <section class="gallery-main">
+        <div class="gallery-main-grid">
+          <div class="gallery-main-item gallery-main-item--wide">
+            <div class="gallery-placeholder-inner"><div class="ph-icon"></div><span>Hackathon</span></div>
+          </div>
+          <div class="gallery-main-item gallery-main-item--tall">
+            <div class="gallery-placeholder-inner"><div class="ph-icon"></div><span>E-Summit</span></div>
+          </div>
+          <div class="gallery-main-item">
+            <div class="gallery-placeholder-inner"><div class="ph-icon"></div><span>Innovation Lab</span></div>
+          </div>
+          <div class="gallery-main-item">
+            <div class="gallery-placeholder-inner"><div class="ph-icon"></div><span>ATL Workshop</span></div>
+          </div>
+          <div class="gallery-main-item gallery-main-item--wide">
+            <div class="gallery-placeholder-inner"><div class="ph-icon"></div><span>Boot Camp</span></div>
+          </div>
+          <div class="gallery-main-item">
+            <div class="gallery-placeholder-inner"><div class="ph-icon"></div><span>Climate Mission</span></div>
+          </div>
+          <div class="gallery-main-item">
+            <div class="gallery-placeholder-inner"><div class="ph-icon"></div><span>Field Visit</span></div>
+          </div>
+          <div class="gallery-main-item">
+            <div class="gallery-placeholder-inner"><div class="ph-icon"></div><span>Science Fair</span></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="gallery-footer">
+      <p>School Innovation Council · <a href="./">Home</a> · <a href="https://sic.mic.gov.in" target="_blank" rel="noopener">SIC Portal</a> · <a href="mailto:sic@choithramschool.com">Contact</a></p>
+    </footer>
+
+    <script type="module">
+      // Simple nav toggle for gallery page
+      const navToggle = document.getElementById('navToggle');
+      const navLinks = document.getElementById('navLinks');
+      navToggle?.addEventListener('click', () => navLinks?.classList.toggle('open'));
+      navLinks?.querySelectorAll('a').forEach(a => {
+        a.addEventListener('click', () => navLinks.classList.remove('open'));
+      });
+    </script>
+  </body>
+</html>

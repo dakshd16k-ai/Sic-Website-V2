@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>School Innovation Council — Choithram Educational Society</title>
+    <meta name="description" content="The School Innovation Council (SIC) of Choithram Educational Society fosters innovation, entrepreneurship, and sustainability across four campuses in Indore, MP. Aligned with NEP 2020 and MoE's Innovation Cell." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+      <div class="preloader-inner">
+        <div class="preloader-logo">SIC</div>
+        <div class="preloader-bar"><div class="preloader-bar-fill"></div></div>
+      </div>
+    </div>
+
+    <!-- Cursor Glow -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- WebGL Canvas -->
+    <canvas id="webgl-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="site-nav" id="siteNav">
+      <a href="/" class="nav-brand">SIC</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#ecosystem">Ecosystem</a></li>
+        <li><a href="#council">Council</a></li>
+        <li><a href="#campuses">Campuses</a></li>
+        <li><a href="./gallery.html">Gallery</a></li>
+      </ul>
+      <a href="mailto:sic@choithramschool.com" class="nav-cta">Get in Touch</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="scroll-container">
+
+      <!-- ═══ HERO ═══ -->
+      <section id="hero">
+        <div class="hero-content">
+          <div class="hero-eyebrow">
+            <span class="eyebrow-line"></span>
+            <span>Choithram Educational Society · Indore</span>
+          </div>
+          <h1>
+            <span class="hero-line"><span class="hero-word">School</span></span>
+            <span class="hero-line"><span class="hero-word">Innovation</span></span>
+            <span class="hero-line"><span class="hero-word">Council</span></span>
+          </h1>
+          <p class="hero-desc">Building India's next generation of innovators through a unified ecosystem of Ideation, Innovation &amp; Entrepreneurship — aligned with NEP 2020.</p>
+          <div class="hero-meta">
+            <div class="meta-item">
+              <span class="meta-number">4</span>
+              <span class="meta-label">Campuses</span>
+            </div>
+            <div class="meta-divider"></div>
+            <div class="meta-item">
+              <span class="meta-number">3</span>
+              <span class="meta-label">Active Cells</span>
+            </div>
+            <div class="meta-divider"></div>
+            <div class="meta-item">
+              <span class="meta-number">NEP</span>
+              <span class="meta-label">2020 Aligned</span>
+            </div>
+          </div>
+        </div>
+        <div class="scroll-indicator" id="scrollIndicator">
+          <div class="scroll-line"></div>
+        </div>
+      </section>
+
+      <!-- ═══ ABOUT ═══ -->
+      <section id="about">
+        <div class="section-container">
+          <div class="section-label">
+            <span class="label-dot"></span>
+            <span>About SIC</span>
+          </div>
+          <div class="about-layout">
+            <div class="about-top">
+              <div class="about-heading">
+                <h2>The Catalyst for<br><em>Tomorrow's</em> Changemakers</h2>
+              </div>
+              <div class="about-body">
+                <p class="about-lead">The School Innovation Council is a collaborative initiative by the Ministry of Education's Innovation Cell, AICTE, and CBSE — designed to systematically build an Ideation, Innovation, and Entrepreneurship ecosystem in schools.</p>
+              </div>
+            </div>
+            <div class="about-pillars">
+              <div class="pillar">
+                <div class="pillar-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+                </div>
+                <h3>Ideation</h3>
+                <p>Design thinking, creative problem-solving, and identifying real-world challenges worth solving.</p>
+              </div>
+              <div class="pillar">
+                <div class="pillar-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                </div>
+                <h3>Innovation</h3>
+                <p>Bridging ideas and prototypes through research, technology, and collaborative development.</p>
+              </div>
+              <div class="pillar">
+                <div class="pillar-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                </div>
+                <h3>Entrepreneurship</h3>
+                <p>Transforming innovations into ventures through business planning, mentorship and industry connections.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ ECOSYSTEM ═══ -->
+      <section id="ecosystem">
+        <div class="section-container">
+          <div class="section-label">
+            <span class="label-dot"></span>
+            <span>Our Ecosystem</span>
+          </div>
+          <h2 class="eco-heading">Three cells, one <em>unified</em> mission</h2>
+          <div class="eco-grid">
+            <!-- I-Cell -->
+            <div class="eco-card" data-accent="indigo">
+              <div class="eco-card-inner">
+                <div class="eco-card-number">01</div>
+                <div class="eco-card-icon">
+                  <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+                </div>
+                <h3>Innovation Cell</h3>
+                <p class="eco-card-tag">I-Cell</p>
+                <p class="eco-card-desc">Cultivating scientific temperament and design thinking. The spark that ignites every breakthrough.</p>
+                <div class="eco-card-line"></div>
+              </div>
+            </div>
+            <!-- E-Cell -->
+            <div class="eco-card" data-accent="amber">
+              <div class="eco-card-inner">
+                <div class="eco-card-number">02</div>
+                <div class="eco-card-icon">
+                  <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+                </div>
+                <h3>Entrepreneurship Cell</h3>
+                <p class="eco-card-tag">E-Cell</p>
+                <p class="eco-card-desc">Building business acumen and venture-building skills. The engine that drives ideas to market.</p>
+                <div class="eco-card-line"></div>
+              </div>
+            </div>
+            <!-- Good Earth -->
+            <div class="eco-card" data-accent="emerald">
+              <div class="eco-card-inner">
+                <div class="eco-card-number">03</div>
+                <div class="eco-card-icon">
+                  <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+                </div>
+                <h3>Good Earth</h3>
+                <p class="eco-card-tag">Sustainability</p>
+                <p class="eco-card-desc">Environmental stewardship and sustainable innovation. The conscience of our ecosystem.</p>
+                <div class="eco-card-line"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ VISION ═══ -->
+      <section id="vision">
+        <div class="section-container">
+          <div class="vision-quote">
+            <blockquote>
+              <p>To nurture young scientific minds and allow them to grow into <em>harbingers of change</em> in society — by upholding and fostering a culture of Ideation, Innovation, and Entrepreneurship.</p>
+            </blockquote>
+            <cite>— SIC Vision Statement</cite>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ COUNCIL ═══ -->
+      <section id="council">
+        <div class="section-container">
+          <div class="section-label">
+            <span class="label-dot"></span>
+            <span>Leadership</span>
+          </div>
+          <h2>The Council</h2>
+          <p class="section-desc">Executive leadership guiding innovation across all campuses.</p>
+          <div class="council-grid">
+            <div class="council-card">
+              <div class="council-avatar"><span>CK</span></div>
+              <div class="council-info">
+                <h4>Mrs. Chitralekha Kulkarni</h4>
+                <p>Chairman of the Council</p>
+              </div>
+            </div>
+            <div class="council-card">
+              <div class="council-avatar"><span>VS</span></div>
+              <div class="council-info">
+                <h4>Mr. Vishal Sanwatsar</h4>
+                <p>Dean SIC</p>
+              </div>
+            </div>
+            <div class="council-card">
+              <div class="council-avatar"><span>SB</span></div>
+              <div class="council-info">
+                <h4>Ms. Sumit Bhatia</h4>
+                <p>SIC Convener</p>
+              </div>
+            </div>
+            <div class="council-card council-card--tba">
+              <div class="council-avatar"><span>?</span></div>
+              <div class="council-info">
+                <h4>To Be Announced</h4>
+                <p>SIC Student Head</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ CAMPUSES ═══ -->
+      <section id="campuses">
+        <div class="section-container">
+          <div class="section-label">
+            <span class="label-dot"></span>
+            <span>Our Campuses</span>
+          </div>
+          <h2>Four schools, one ecosystem</h2>
+          <div class="campus-list">
+            <a href="./school/manik-bagh.html" class="campus-row">
+              <span class="campus-num">01</span>
+              <div class="campus-info">
+                <h3>Choithram School, Manik Bagh</h3>
+                <p>Flagship campus · I-Cell · E-Cell · Good Earth</p>
+              </div>
+              <div class="campus-badges">
+                <span class="badge badge--indigo">I-Cell</span>
+                <span class="badge badge--amber">E-Cell</span>
+                <span class="badge badge--emerald">Good Earth</span>
+              </div>
+              <span class="campus-arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></span>
+            </a>
+            <a href="./school/north-campus.html" class="campus-row">
+              <span class="campus-num">02</span>
+              <div class="campus-info">
+                <h3>Choithram School, North Campus</h3>
+                <p>I-Cell · E-Cell initiatives</p>
+              </div>
+              <div class="campus-badges">
+                <span class="badge badge--indigo">I-Cell</span>
+                <span class="badge badge--amber">E-Cell</span>
+              </div>
+              <span class="campus-arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></span>
+            </a>
+            <a href="./school/international.html" class="campus-row">
+              <span class="campus-num">03</span>
+              <div class="campus-info">
+                <h3>Choithram International</h3>
+                <p>IB World School · Global innovation frameworks</p>
+              </div>
+              <div class="campus-badges">
+                <span class="badge badge--indigo">I-Cell</span>
+                <span class="badge badge--amber">E-Cell</span>
+              </div>
+              <span class="campus-arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></span>
+            </a>
+            <a href="./school/tirathbai-kalachand.html" class="campus-row">
+              <span class="campus-num">04</span>
+              <div class="campus-info">
+                <h3>Tirathbai Kalachand School</h3>
+                <p>Building innovation foundations</p>
+              </div>
+              <div class="campus-badges">
+                <span class="badge badge--indigo">I-Cell</span>
+                <span class="badge badge--amber">E-Cell</span>
+              </div>
+              <span class="campus-arrow"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ CTA ═══ -->
+      <section id="cta">
+        <div class="section-container">
+          <div class="cta-content">
+            <h2>Ready to innovate?</h2>
+            <p>Join the movement shaping the future of student innovation in India.</p>
+            <div class="cta-actions">
+              <a href="mailto:sic@choithramschool.com" class="btn btn--primary">Get in Touch</a>
+              <a href="https://sic.mic.gov.in" target="_blank" rel="noopener" class="btn btn--ghost">Visit SIC Portal</a>
+            </div>
+            <div class="cta-contact-info">
+              <a href="mailto:sic@choithramschool.com">sic@choithramschool.com</a>
+              <span class="cta-dot">·</span>
+              <a href="tel:+07312475254">+0731-2475254</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="footer-logo">SIC</span>
+          <p>School Innovation Council<br>Choithram Educational Society, Indore</p>
+        </div>
+        <div class="footer-links-grid">
+          <div class="footer-col">
+            <h5>Navigate</h5>
+            <a href="#about">About</a>
+            <a href="#ecosystem">Ecosystem</a>
+            <a href="#council">Council</a>
+            <a href="#campuses">Campuses</a>
+          </div>
+          <div class="footer-col">
+            <h5>Resources</h5>
+            <a href="https://sic.mic.gov.in" target="_blank" rel="noopener">SIC Portal</a>
+            <a href="https://choithramschool.com" target="_blank" rel="noopener">Choithram School</a>
+            <a href="./gallery.html">Gallery</a>
+            <a href="mailto:sic@choithramschool.com">Contact</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2025 School Innovation Council — Choithram Educational Society</p>
+          <p>Aligned with NEP 2020 · MoE Innovation Cell · CBSE</p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

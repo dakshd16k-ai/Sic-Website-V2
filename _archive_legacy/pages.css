@@ -1,0 +1,332 @@
+/* ═══════════════════════════════════════════════════
+   SIC Website — School Sub-Page Styles
+   Matches "Midnight Editorial" design system v4.0
+   ═══════════════════════════════════════════════════ */
+
+/* —— School Hero —— */
+.school-hero {
+  min-height: 55vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 0 var(--gutter) var(--s-4xl);
+  background: var(--bg-deep);
+  position: relative;
+  z-index: 2;
+}
+
+.school-hero-inner {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  width: 100%;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-sm);
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: color var(--dur-fast) ease;
+  margin-bottom: var(--s-2xl);
+}
+
+.back-link:hover { color: var(--text-primary); }
+
+.school-hero-label {
+  font-size: 0.82rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--text-muted);
+  margin-bottom: var(--s-lg);
+}
+
+.school-hero h1 {
+  font-size: clamp(2.4rem, 5.5vw, 4rem);
+  margin-bottom: var(--s-xl);
+}
+
+.school-hero > p,
+.school-hero-inner > p {
+  font-size: 1.1rem;
+  max-width: 600px;
+  line-height: 1.75;
+}
+
+/* —— Cell Section —— */
+.cell-section {
+  background: var(--bg-deep);
+  position: relative;
+  z-index: 2;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.cell-section-inner {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: var(--s-5xl) var(--gutter);
+}
+
+.cell-header {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-xl);
+  margin-bottom: var(--s-3xl);
+}
+
+.cell-icon {
+  width: 56px; height: 56px;
+  border-radius: var(--r-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cell-icon svg { width: 28px; height: 28px; }
+
+.cell-icon.icell {
+  background: var(--indigo-surface);
+  border: 1px solid var(--indigo-border);
+  color: var(--indigo-soft);
+}
+.cell-icon.ecell {
+  background: var(--amber-surface);
+  border: 1px solid var(--amber-border);
+  color: var(--amber-soft);
+}
+.cell-icon.earth {
+  background: var(--emerald-surface);
+  border: 1px solid var(--emerald-border);
+  color: var(--emerald-soft);
+}
+
+.cell-header-text { flex: 1; }
+
+.cell-label {
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-bottom: var(--s-sm);
+}
+
+.cell-label.icell { color: var(--indigo-soft); }
+.cell-label.ecell { color: var(--amber-soft); }
+.cell-label.earth { color: var(--emerald-soft); }
+
+.cell-header-text h2 {
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  margin-bottom: var(--s-md);
+  text-align: left;
+}
+
+.cell-header-text > p {
+  text-align: left;
+  max-width: 560px;
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+
+/* —— Head Card —— */
+.cell-head-card {
+  display: flex;
+  align-items: center;
+  gap: var(--s-lg);
+  padding: var(--s-lg) var(--s-xl);
+  background: rgba(17, 21, 32, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--r-md);
+  margin-bottom: var(--s-3xl);
+  max-width: 420px;
+  transition: border-color var(--dur-norm) ease;
+}
+
+.cell-head-card:hover { border-color: var(--border-hover); }
+
+.cell-head-card.placeholder {
+  border-style: dashed;
+  opacity: 0.6;
+}
+
+.cell-head-avatar {
+  width: 52px; height: 52px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+.cell-head-avatar img { width: 100%; height: 100%; object-fit: cover; }
+
+.cell-head-avatar.icell { background: var(--indigo-surface); color: var(--indigo-soft); border: 1px solid var(--indigo-border); }
+.cell-head-avatar.ecell { background: var(--amber-surface); color: var(--amber-soft); border: 1px solid var(--amber-border); }
+.cell-head-avatar.earth { background: var(--emerald-surface); color: var(--emerald-soft); border: 1px solid var(--emerald-border); }
+
+.cell-head-info h4 {
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 2px;
+}
+
+.cell-head-info p {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* —— Activities Grid —— */
+.activities-label {
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--text-muted);
+  margin-bottom: var(--s-lg);
+}
+
+.activities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: var(--s-md);
+}
+
+.activity-item {
+  padding: var(--s-xl);
+  background: rgba(17, 21, 32, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--r-md);
+  transition: all var(--dur-norm) var(--ease);
+}
+
+.activity-item:hover {
+  border-color: var(--border-hover);
+  transform: translateY(-2px);
+}
+
+.activity-item h4 {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: var(--s-sm);
+}
+
+.activity-item p {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+/* —— Team Section —— */
+.school-team {
+  background: var(--bg-primary);
+  border-top: 1px solid var(--border-subtle);
+  position: relative;
+  z-index: 2;
+}
+
+.school-team-inner {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: var(--s-5xl) var(--gutter);
+}
+
+.school-team h2 {
+  margin-bottom: var(--s-2xl);
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--s-md);
+}
+
+.team-card {
+  background: rgba(17, 21, 32, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--r-md);
+  padding: var(--s-xl) var(--s-lg);
+  text-align: center;
+  transition: border-color var(--dur-norm) ease;
+}
+
+.team-card:hover { border-color: var(--border-hover); }
+
+.team-card-avatar {
+  width: 52px; height: 52px;
+  border-radius: 50%;
+  margin: 0 auto var(--s-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  color: var(--text-muted);
+  overflow: hidden;
+}
+.team-card-avatar img { width: 100%; height: 100%; object-fit: cover; }
+
+.team-card h4 {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 3px;
+}
+
+.team-card p {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  letter-spacing: 0.04em;
+}
+
+/* —— School Footer —— */
+.school-footer {
+  border-top: 1px solid var(--border-subtle);
+  padding: var(--s-2xl) var(--gutter);
+  text-align: center;
+  background: var(--bg-deep);
+  position: relative;
+  z-index: 2;
+}
+
+.school-footer p {
+  font-size: 0.85rem;
+  color: var(--text-faint);
+  margin: 0 auto;
+}
+
+.school-footer a {
+  color: var(--text-muted);
+  transition: color var(--dur-fast) ease;
+}
+.school-footer a:hover { color: var(--text-primary); }
+
+/* —— Responsive —— */
+@media (max-width: 768px) {
+  .school-hero { min-height: 40vh; padding: 120px var(--gutter) var(--s-2xl); }
+  .cell-section-inner { padding: var(--s-3xl) var(--gutter); }
+  .cell-header { flex-direction: column; gap: var(--s-md); }
+  .cell-head-card { max-width: 100%; }
+  .activities-grid { grid-template-columns: 1fr; }
+  .school-team-inner { padding: var(--s-3xl) var(--gutter); }
+  .team-grid { grid-template-columns: repeat(2, 1fr); }
+}
